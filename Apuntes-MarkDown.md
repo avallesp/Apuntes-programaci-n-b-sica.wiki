@@ -36,20 +36,42 @@ Para identar un bloque de código hay identar todo el bloque con 4 espacios o un
         </body>
     </html>
 
+
+###Código Inline
+
+Se indica marcando la expresión entre tildes inversas:  
+ej.- Pulsa la tecla `Intro` y escribe `myFunc(var1, var2)`
+
 ###Líneas horizontales  
 Se crean insertando 3 guiones, asteriscos o subrayados
-\[GitHub\]\(https://github.com/\)  [GitHub](https://github.com/)
+
 ---
 
 ###Enlaces
 En markdown hay dos tipos de enlaces: inline y reference.   
-El texto del enlace va entre barras:\[ \] y el enlace entre paréntesis. 
-Ej.- 
-###Énfasis
+En los enlaces inline el texto del enlace va entre barras:\[ \] y el enlace entre paréntesis. 
+Se admiten paths absolutos o relativos.  
 
-###Código
+Ej. \[GitHub\]\(https://github.com/)  
+[GitHub](https://github.com/)
+
+Las referencias van entre dos barras dobles y el texto va separado por una barra vertical:  
+
+\[\[my internal link\|internal-ref\]\] 
+
+[[my internal link|internal-ref]] 
+
+###Énfasis
+*Cursiva*: Se indica con el carácter *asterisco* o _subrayado_ (em)  
+
+**Negrita**: Doble asterisco o doble subrayado (strong)
 
 ###Imágenes
+Los enlaces a imágenes se marcan como los enlaces pero precedidos por un signo de admiración.
+
+Ej.- \!\[My Unicorn\]\(https://github.com/unicorn.png)   
+
+![My Unicorn](https://github.com/unicorn.png)
 
 ###Enlaces automáticos
 URLs entre \< y \>:  <https://github.com/>
@@ -57,9 +79,7 @@ URLs entre \< y \>:  <https://github.com/>
 ###Scaping
 Para que se muestren los caracteres propios de Markdown tienen que ir precedidos del carácter de escape \\
 
-##Constantes en JavaScript
 
-JavaScript soporta los siguientes tipos de constantes:
 
 
 

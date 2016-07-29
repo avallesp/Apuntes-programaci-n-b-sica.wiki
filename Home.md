@@ -1,7 +1,7 @@
 #Apuntes programación básica.
 
-*Apuntes MarkDown  
-*Constantes y variables  
+* Apuntes MarkDown  
+* Constantes y variables  
 
 
 

@@ -38,11 +38,13 @@ Para identar un bloque de código hay identar todo el bloque con 4 espacios o un
 
 ###Líneas horizontales  
 Se crean insertando 3 guiones, asteriscos o subrayados
-
+\[GitHub\]\(https://github.com/\)  [GitHub](https://github.com/)
 ---
 
 ###Enlaces
-
+En markdown hay dos tipos de enlaces: inline y reference.   
+El texto del enlace va entre barras:\[ \] y el enlace entre paréntesis. 
+Ej.- 
 ###Énfasis
 
 ###Código
@@ -51,6 +53,7 @@ Se crean insertando 3 guiones, asteriscos o subrayados
 
 ###Enlaces automáticos
 URLs entre \< y \>:  <https://github.com/>
+
 ###Scaping
 Para que se muestren los caracteres propios de Markdown tienen que ir precedidos del carácter de escape \\
 

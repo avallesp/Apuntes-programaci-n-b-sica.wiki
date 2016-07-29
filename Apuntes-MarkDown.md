@@ -4,7 +4,7 @@
 Los párrafos se crean al insertar dos espacios y un salto de línea o dos saltos de línea.  
 
 ###Encabezados
-Se indican con el carácter \#, el nivel depende del número de \# indicados.
+Se indican con el carácter \#, el nivel depende del número de caracteres \#: 1, 2, 3...
 
 ###Citas
 Para sangrar párrafos estilo e-Mail hay que usar el carácter \>
